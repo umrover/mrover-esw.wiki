@@ -21,7 +21,7 @@ As you walk through the guide, keep the following questions in mind:
 
 ## Prerequisites
 
-* STM32CubeIDE [installed](STM32CubeIDE Installation)
+* STM32CubeIDE [installed](STM32CubeIDE-Installation)
 * STM32G431RB Nucleo (pictured below)
 <img width="600" height="336" alt="f303re-nucleo" src="https://github.com/user-attachments/assets/4bcd526c-a7bd-44fe-990b-10779073f3a0" />
 
