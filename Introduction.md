@@ -6,7 +6,7 @@ to supplement the starter projects.
 ## Starter Projects
 All new members are asked to complete the following:
 
-1. [Install STM32CubeIDE](STM32CubeIDE-Installation)
+1. [Install STM32CubeIDE](STM32CubeIDE#Downloading-and-Installing)
 2. [Starter Project: LED](LED-Starter-Project)
 3. [Starter Project: Servo Part 1](Servo-Part-1-Starter-Project)
 4. [Starter Project: Servo Part 2](Servo-Part-2-Starter-Project)
