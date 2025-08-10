@@ -6,7 +6,7 @@ C++, and Python to abstract the functions needed by the other teams for easy use
 different communication protocols such as CAN and I2C to transmit and receive data from sensors,
 motors, and various other components.
 
-New to ESW? Check out the [getting started page](getting-started/intro.md) for developer setup and starter projects.
+New to ESW? Check out the [getting started page](Introduction) for developer setup and starter projects.
 
 ## Overview
 ESW is split into two groups: Controls and Telemetry. The main difference is simply the subject
