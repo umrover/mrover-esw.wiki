@@ -21,13 +21,13 @@ As you walk through the guide, keep the following questions in mind:
 
 ## Prerequisites
 
-* STM32CubeIDE [installed](STM32CubeIDE-Installation)
+* STM32CubeIDE [installed](STM32CubeIDE#Downloading-and-Installing)
 * STM32G431RB Nucleo (pictured below)
 <img width="600" height="336" alt="f303re-nucleo" src="https://github.com/user-attachments/assets/4bcd526c-a7bd-44fe-990b-10779073f3a0" />
 
 ## Guide
 
-Open up Cube IDE and create a new project called tutorial by following the steps in the [Cube IDE New Project Guide](STM32CubeIDE-New-Project).
+Open up Cube IDE and create a new project called tutorial by following the steps in the [Cube IDE New Project Guide](STM32CubeIDE#Creating-a-New-Project).
 
 When creating a new project, the pins are not configured by default. This matters because on the Nucleo, the button and the LED are already connected to a particular pin so we need to change the pin's functionality if we want to use it. In order to determine which pins are connected to the button and the LED, one can visit [this](https://os.mbed.com/platforms/ST-Nucleo-G474RE/) page.
 
