@@ -1,5 +1,3 @@
-# LED Starter Project
-
 ## About
 This tutorial is intended to get you more familiar with a Nucleo
 (with STM32G431RB MCU) and the Cube IDE.
