@@ -1,5 +1,3 @@
-# Introduction
-
 Welcome to MRover Embedded Software! The Getting Started section is designed to get you up and
 running as smooth as possible. It consists of three starter projects to help you get experience with
 using microcontrollers and communication protocols. There is also useful information linked below
